@@ -151,7 +151,34 @@ Multiple agents cooperate for high-level decision making. Tasks are decomposed i
 
 ### Core Directories
 
-<pre> multiagent/ ├── src/ # Source code modules │ ├── rl/ # Reinforcement learning implementation │ │ ├── doubleDQN/ # Double DQN agent and replay buffer │ │ ├── object_selection_env.py # Custom Gymnasium environment │ │ ├── path_estimators.py # path planning │ │ └── visual_grid.py # Grid visualization utilities │ │ │ ├── controllers/ # Robot controllers (PID, impedance) │ ├── manipulators/ # Robot manipulator interfaces │ ├── grippers/ # Gripper control modules (parallel, suction) │ ├── sensors/ # Sensor interfaces (cameras, LiDAR) │ └── utils/ # Utility functions (splines, transformations) │ ├── scripts/ # Training and testing scripts │ ├── Reinforcement Learning/ # RL training and evaluation │ │ ├── doubleDQN_script/ # DDQN training scripts │ │ ├── MASAC/ # Multi-agent SAC implementation │ │ └── MARL/ │ │ └── src/ │ │ └── gat_cvd/ # Graph Attention Network implementation │ │ │ ├── RRT/ # RRT path planning scripts │ └── Cobot_Trajectory_Generator/ # Trajectory generation tools │ └── assets/ # Robot models and configuration files ├── franka_panda.urdf # Franka Panda robot URDF └── franka_conservative_spheres_robot_description.yaml # Collision spheres </pre>
+multiagent/
+├── src/                                      # Source code modules
+│   ├── rl/                                   # Reinforcement learning implementation
+│   │   ├── doubleDQN/                        # Double DQN agent and replay buffer
+│   │   ├── object_selection_env.py           # Custom Gymnasium environment
+│   │   ├── path_estimators.py                # path planning
+│   │   └── visual_grid.py                    # Grid visualization utilities
+│   │
+│   ├── controllers/                          # Robot controllers (PID, impedance)
+│   ├── manipulators/                         # Robot manipulator interfaces
+│   ├── grippers/                             # Gripper control modules (parallel, suction)
+│   ├── sensors/                              # Sensor interfaces (cameras, LiDAR)
+│   └── utils/                                # Utility functions (splines, transformations)
+│
+├── scripts/                                  # Training and testing scripts
+│   ├── Reinforcement Learning/              # RL training and evaluation
+│   │   ├── doubleDQN_script/                # DDQN training scripts
+│   │   ├── MASAC/                            # Multi-agent SAC implementation
+│   │   └── MARL/
+│   │       └── src/
+│   │           └── gat_cvd/                 # Graph Attention Network implementation
+│   │
+│   ├── RRT/                                  # RRT path planning scripts
+│   └── Cobot_Trajectory_Generator/          # Trajectory generation tools
+│
+└── assets/                                   # Robot models and configuration files
+    ├── franka_panda.urdf                     # Franka Panda robot URDF
+    └── franka_conservative_spheres_robot_description.yaml # Collision spheres
 
 ## Installation
 
