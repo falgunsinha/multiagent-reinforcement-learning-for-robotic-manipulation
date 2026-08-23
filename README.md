@@ -151,6 +151,7 @@ Multiple agents cooperate for high-level decision making. Tasks are decomposed i
 
 ### Core Directories
 
+```text
 multiagent/
 ├── src/                                      # Source code modules
 │   ├── rl/                                   # Reinforcement learning implementation
@@ -179,6 +180,7 @@ multiagent/
 └── assets/                                   # Robot models and configuration files
     ├── franka_panda.urdf                     # Franka Panda robot URDF
     └── franka_conservative_spheres_robot_description.yaml # Collision spheres
+```
 
 ## Installation
 
