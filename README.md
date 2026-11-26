@@ -1,4 +1,4 @@
-# Multiagent Reinforcement Learning for Robotic Manipulation
+# Multi-agent Reinforcement Learning for Robotic Manipulation
 
 A comprehensive framework for developing multi-agent reinforcement learning for robotic manipulation tasks (grasping, pick and place) using NVIDIA Isaac Sim.
 
