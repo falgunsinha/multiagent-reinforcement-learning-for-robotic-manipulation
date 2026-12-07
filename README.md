@@ -20,7 +20,11 @@ Multiple agents cooperate for high-level decision making. Tasks are decomposed i
 - Moves objects closer to the cobot when beneficial
 - Improves future productivity and efficiency in dynamic environment
 
-[Watch the demo](assets/videos/DDQN_mGAT_decision_making_reshuffling.mp4)
+
+
+https://github.com/user-attachments/assets/bfde4442-00e0-4066-ac59-beb8d5caa84e
+
+
 
 ## Environment Setup
 
